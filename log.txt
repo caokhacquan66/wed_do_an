@@ -1,0 +1,33 @@
+2024-11-11 15:18:38 +0000 : Initialization
+2024-11-11 15:18:38 +0000 : applicationWillFinishLaunching
+2024-11-11 15:18:38 +0000 : USER ID : 282927
+2024-11-11 15:18:38 +0000 : App Version : 1.9(231201)
+2024-11-11 15:18:38 +0000 : OS : Version 13.0.1 (Build 22A400)
+2024-11-11 15:18:38 +0000 : TimeZone : Asia/Ho_Chi_Minh GMT+7 25200
+2024-11-11 15:18:38 +0000 : Locale : en_VN
+2024-11-11 15:18:38 +0000 : applicationDidFinishLaunching
+2024-11-11 15:18:39 +0000 : API - sysinfo
+2024-11-11 15:18:39 +0000 : API Parameters- {
+    "batt_cycle" = 128;
+    "board_id" = "--";
+    cpu = "--";
+    display = 1280x800;
+    family = "MacBook Pro";
+    "hdd_cap" = 245107195904;
+    "hdd_type" = "--";
+    host = "macbook-pro-ca-qun.local";
+    locale = "en_VN";
+    mac = "C4:91:0C:B5:8E:5F";
+    model = "MacBookPro17,1";
+    os = "Version 13.0.1 (Build 22A400)";
+    platform = 1;
+    ram = 8589934592;
+    serial = FVFDPZBVQ05D;
+    smc = "--";
+    timezone = "Asia/Ho_Chi_Minh GMT+7 25200";
+    username = mac;
+    uuid = "CFBD3A54-25C5-52A7-BB25-7F28171354B6";
+    version = "--";
+}
+2024-11-11 15:18:39 +0000 : verifyApp
+2024-11-11 15:18:39 +0000 : ReceiptStatus:11203
